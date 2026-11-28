@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+input,
+button,
+textarea {
+  padding: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+label {
+  justify-self: center;
+}
